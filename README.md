@@ -1,3 +1,5 @@
+"By 30 you have the face you deserve" - John Davis
+
 "Everybody's got a rock" - Mindhunter by John Douglas and Mark Olshaker
 
 "If you choose not to decide, you still have made a choice" - Freewill by Rush 
