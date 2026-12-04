@@ -1,3 +1,5 @@
+"I liked my inefficiency. I'm going to miss it" - Untitled Engineer
+
 "By 30 you have the face you deserve" - John Davis
 
 "Everybody's got a rock" - Mindhunter by John Douglas and Mark Olshaker
